@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abu Saleh Muhammad Saimon | AI & Data Science Researcher</title>
+  <meta name="description" content="AI and Data Science researcher at Washington University of Science and Technology. 457 citations, h-index 14. Healthcare AI, big data analytics, precision medicine." />
+  <meta property="og:title" content="Abu Saleh Muhammad Saimon — AI & Data Science Researcher" />
+  <meta property="og:description" content="458 citations · h-index 14 · 15 peer-reviewed publications · Best Paper Award AIR 2025" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:        #F7F8FA;
+      --bg-card:   #FFFFFF;
+      --bg-alt:    #F0F2F5;
+      --slate:     #2D3748;
+      --slate-mid: #4A5568;
+      --slate-lt:  #718096;
+      --emerald:   #059669;
+      --em-dark:   #047857;
+      --em-light:  #D1FAE5;
+      --em-glow:   rgba(5,150,105,0.12);
+      --border:    #E2E8F0;
+      --border-em: rgba(5,150,105,0.25);
+      --white:     #FFFFFF;
+      --ink:       #1A202C;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Inter", sans-serif; background: var(--bg); color: var(--slate); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+
+    /* ── NAV ── */
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(247,248,250,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 0 2.5rem; height: 58px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { font-family: "JetBrains Mono", monospace; font-size: 0.78rem; font-weight: 500; color: var(--emerald); letter-spacing: 0.06em; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--slate-lt); text-decoration: none; font-size: 0.86rem; font-weight: 500; transition: color 0.18s; }
+    .nav-links a:hover { color: var(--emerald); }
+
+    /* ── HERO ── */
+    .hero { max-width: 1100px; margin: 0 auto; padding: 5rem 2rem 4rem; display: grid; grid-template-columns: 1fr 380px; gap: 5rem; align-items: start; }
+    .hero-eyebrow { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; color: var(--emerald); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.6rem; }
+    .hero-eyebrow::before { content: ""; display: inline-block; width: 24px; height: 2px; background: var(--emerald); }
+    .hero-name { font-family: "Lora", serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 600; color: var(--ink); line-height: 1.1; margin-bottom: 0.5rem; }
+    .hero-name em { font-style: italic; font-weight: 400; color: var(--emerald); }
+    .hero-role { font-size: 1rem; color: var(--slate-mid); margin-bottom: 0.25rem; }
+    .hero-affil { font-size: 0.88rem; color: var(--emerald); font-weight: 600; margin-bottom: 2rem; }
+    .hero-bio { font-size: 0.95rem; color: var(--slate-mid); line-height: 1.8; margin-bottom: 2.5rem; max-width: 500px; }
+    .hero-cta { display: flex; gap: 0.85rem; flex-wrap: wrap; }
+    .btn-em { background: var(--emerald); color: #fff; padding: 0.65rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.86rem; transition: background 0.18s, transform 0.15s; display: inline-block; }
+    .btn-em:hover { background: var(--em-dark); transform: translateY(-1px); }
+    .btn-outline { border: 1.5px solid var(--border); color: var(--slate-mid); padding: 0.63rem 1.4rem; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.86rem; background: var(--white); transition: border-color 0.18s, color 0.18s; display: inline-block; }
+    .btn-outline:hover { border-color: var(--emerald); color: var(--emerald); }
+
+    /* ── HERO RIGHT ── */
+    .hero-right { display: flex; flex-direction: column; gap: 1.5rem; }
+    .photo-wrap { width: 180px; height: 180px; border-radius: 50%; overflow: hidden; border: 3px solid var(--emerald); box-shadow: 0 8px 32px rgba(5,150,105,0.15); margin: 0 auto; }
+    .photo-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+
+    /* ── METRICS CARD ── */
+    .metrics-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .metrics-card-title { font-family: "JetBrains Mono", monospace; font-size: 0.66rem; color: var(--slate-lt); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1.1rem; }
+    .metrics-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 0.75rem; margin-bottom: 1.25rem; }
+    .metric { text-align: center; padding: 0.6rem 0.3rem; background: var(--bg-alt); border-radius: 8px; }
+    .metric-num { font-family: "Lora", serif; font-size: 1.7rem; font-weight: 600; color: var(--emerald); line-height: 1; }
+    .metric-label { font-size: 0.66rem; color: var(--slate-lt); font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.25rem; }
+    .chart-label { font-size: 0.68rem; color: var(--slate-lt); margin-bottom: 0.5rem; }
+    .bar-chart { display: flex; align-items: flex-end; gap: 4px; height: 64px; min-height: 64px; }
+    .bar-col { display: flex; flex-direction: column; align-items: center; gap: 3px; flex: 1; min-width: 0; }
+    .bar { width: 100%; border-radius: 3px 3px 0 0; background: var(--emerald); opacity: 0.85; min-height: 3px; transition: height 1s cubic-bezier(0.23,1,0.32,1); }
+    .bar-year { font-size: 0.56rem; color: var(--slate-lt); font-family: "JetBrains Mono", monospace; white-space: nowrap; }
+
+    /* ── BADGES ── */
+    .badges-strip { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 1rem 2rem; display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: center; }
+    .badge { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 100px; font-size: 0.75rem; font-weight: 500; }
+    .badge-em    { background: var(--em-light); color: var(--em-dark); border: 1px solid var(--border-em); }
+    .badge-gold  { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+    .badge-slate { background: var(--bg-alt); color: var(--slate-mid); border: 1px solid var(--border); }
+
+    /* ── SECTIONS ── */
+    .section { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; }
+    .section-alt { background: var(--bg-alt); }
+    .section-alt .section { max-width: 100%; padding-left: calc((100% - 1100px)/2 + 2rem); padding-right: calc((100% - 1100px)/2 + 2rem); }
+    .sec-eyebrow { font-family: "JetBrains Mono", monospace; font-size: 0.68rem; color: var(--emerald); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.4rem; display: flex; align-items: center; gap: 0.5rem; }
+    .sec-eyebrow::before { content: ""; display: inline-block; width: 16px; height: 2px; background: var(--emerald); }
+    .sec-title { font-family: "Lora", serif; font-size: 1.8rem; font-weight: 600; color: var(--ink); margin-bottom: 2rem; }
+
+    /* ── INTERESTS ── */
+    .interests-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: 1rem; }
+    .interest-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.3rem; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+    .interest-card:hover { border-color: var(--emerald); box-shadow: 0 4px 16px var(--em-glow); transform: translateY(-2px); }
+    .interest-icon { font-size: 1.4rem; margin-bottom: 0.6rem; }
+    .interest-title { font-weight: 600; color: var(--ink); font-size: 0.88rem; margin-bottom: 0.3rem; }
+    .interest-desc { font-size: 0.78rem; color: var(--slate-lt); line-height: 1.6; }
+
+    /* ── PUBLICATIONS ── */
+    .pub-list { display: flex; flex-direction: column; gap: 0.85rem; }
+    .pub-item { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.4rem; display: grid; grid-template-columns: 2.2rem 1fr; gap: 1rem; transition: border-color 0.2s, box-shadow 0.2s; }
+    .pub-item:hover { border-color: var(--emerald); box-shadow: 0 2px 12px var(--em-glow); }
+    .pub-num { font-family: "JetBrains Mono", monospace; font-size: 0.7rem; color: var(--emerald); font-weight: 500; padding-top: 2px; }
+    .pub-title { font-size: 0.88rem; font-weight: 600; color: var(--ink); margin-bottom: 0.3rem; line-height: 1.45; }
+    .pub-title a { color: inherit; text-decoration: none; }
+    .pub-title a:hover { color: var(--emerald); }
+    .pub-meta { font-size: 0.75rem; color: var(--slate-lt); margin-bottom: 0.45rem; }
+    .pub-tags { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .pub-tag { font-size: 0.65rem; padding: 0.15rem 0.5rem; border-radius: 4px; font-family: "JetBrains Mono", monospace; }
+    .tag-cite  { background: var(--em-light); color: var(--em-dark); }
+    .tag-year  { background: var(--bg-alt); color: var(--slate-lt); }
+    .pub-more  { margin-top: 1rem; font-size: 0.8rem; color: var(--slate-lt); }
+    .pub-more a { color: var(--emerald); text-decoration: none; }
+
+    /* ── SERVICE ── */
+    .service-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px,1fr)); gap: 1rem; }
+    .service-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.3rem 1.4rem; transition: border-color 0.2s, box-shadow 0.2s; }
+    .service-card:hover { border-color: var(--emerald); box-shadow: 0 2px 12px var(--em-glow); }
+    .service-tag { font-family: "JetBrains Mono", monospace; font-size: 0.65rem; color: var(--emerald); letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 0.5rem; font-weight: 500; }
+    .service-title { font-weight: 600; color: var(--ink); font-size: 0.87rem; margin-bottom: 0.3rem; line-height: 1.4; }
+    .service-venue { font-size: 0.76rem; color: var(--slate-lt); margin-bottom: 0.35rem; }
+    .service-detail { font-size: 0.76rem; color: var(--slate-mid); }
+
+    /* ── AWARDS ── */
+    .award-list { display: flex; flex-direction: column; gap: 0.85rem; }
+    .award-card { background: var(--white); border: 1px solid #FCD34D; border-radius: 10px; padding: 1.25rem 1.4rem; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .award-icon { font-size: 1.5rem; flex-shrink: 0; }
+    .award-title { font-weight: 600; color: var(--ink); font-size: 0.88rem; margin-bottom: 0.2rem; }
+    .award-source { font-size: 0.76rem; color: #B45309; margin-bottom: 0.3rem; font-weight: 500; }
+    .award-desc { font-size: 0.76rem; color: var(--slate-lt); line-height: 1.6; }
+
+    /* ── TIMELINE ── */
+    .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .tl-sub { font-family: "JetBrains Mono", monospace; font-size: 0.68rem; color: var(--emerald); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .timeline { position: relative; }
+    .timeline::before { content: ""; position: absolute; left: 10px; top: 6px; bottom: 6px; width: 1px; background: var(--border); }
+    .tl-item { display: grid; grid-template-columns: 22px 1fr; gap: 1.1rem; padding-bottom: 1.8rem; }
+    .tl-dot { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--emerald); background: var(--bg); position: relative; z-index: 1; margin-top: 2px; flex-shrink: 0; }
+    .tl-dot.filled { background: var(--emerald); }
+    .tl-period { font-family: "JetBrains Mono", monospace; font-size: 0.67rem; color: var(--emerald); margin-bottom: 0.25rem; }
+    .tl-title { font-weight: 600; color: var(--ink); font-size: 0.9rem; margin-bottom: 0.15rem; }
+    .tl-org { font-size: 0.8rem; color: var(--slate-lt); margin-bottom: 0.35rem; }
+    .tl-desc { font-size: 0.78rem; color: var(--slate-mid); line-height: 1.6; }
+
+    /* ── CONTACT ── */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .contact-bio { font-size: 0.92rem; color: var(--slate-mid); line-height: 1.8; margin-bottom: 1.5rem; }
+    .contact-links { display: flex; flex-direction: column; gap: 0.65rem; }
+    .contact-link { display: flex; align-items: center; gap: 0.85rem; color: var(--slate-mid); text-decoration: none; font-size: 0.85rem; padding: 0.65rem 1rem; background: var(--white); border: 1px solid var(--border); border-radius: 8px; transition: border-color 0.18s, color 0.18s; }
+    .contact-link:hover { border-color: var(--emerald); color: var(--emerald); }
+    .form-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 1.8rem; box-shadow: 0 2px 12px rgba(0,0,0,0.04); }
+    .form-group { margin-bottom: 1rem; }
+    .form-label { display: block; font-size: 0.7rem; color: var(--slate-lt); font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.4rem; }
+    .form-input, .form-textarea { width: 100%; border: 1px solid var(--border); border-radius: 6px; padding: 0.65rem 0.85rem; color: var(--ink); font-family: "Inter", sans-serif; font-size: 0.88rem; outline: none; box-sizing: border-box; background: var(--bg); transition: border-color 0.18s, box-shadow 0.18s; resize: vertical; }
+    .form-input:focus, .form-textarea:focus { border-color: var(--emerald); box-shadow: 0 0 0 3px var(--em-glow); }
+    .form-submit { width: 100%; background: var(--emerald); color: #fff; border: none; padding: 0.78rem; border-radius: 6px; font-weight: 600; font-size: 0.9rem; cursor: pointer; font-family: "Inter", sans-serif; transition: background 0.18s; }
+    .form-submit:hover { background: var(--em-dark); }
+
+    /* ── DIVIDER ── */
+    .divider { height: 1px; background: var(--border); max-width: 1100px; margin: 0 auto; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--slate); color: rgba(255,255,255,0.7); padding: 2rem 2.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-name { font-family: "Lora", serif; font-size: 1rem; color: #fff; }
+    .footer-sub { font-size: 0.76rem; margin-top: 0.2rem; opacity: 0.65; }
+    .footer-right { font-size: 0.76rem; text-align: right; opacity: 0.65; }
+    .footer-right a { color: #6EE7B7; text-decoration: none; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 0 1.5rem; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 3rem 1.5rem 2.5rem; gap: 2.5rem; }
+      .hero-right { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+      .photo-wrap { width: 150px; height: 150px; }
+      .metrics-card { flex: 1; min-width: 260px; }
+      .badges-strip { padding: 1rem 1.2rem; }
+      .section { padding: 3rem 1.5rem; }
+      .section-alt .section { padding: 3rem 1.5rem; }
+      .tl-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      footer { padding: 1.5rem; }
+    }
+    @media (max-width: 600px) {
+      .interests-grid { grid-template-columns: 1fr; }
+      .service-grid { grid-template-columns: 1fr; }
+      .metrics-row { grid-template-columns: repeat(3,1fr); }
+      .hero-right { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-brand">salehsaimon.com</span>
+  <ul class="nav-links">
+    <li><a href="#research">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#service">Service</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <p class="hero-eyebrow">AI &amp; Data Science Researcher</p>
+    <h1 class="hero-name">Abu Saleh<br /><em>Muhammad Saimon</em></h1>
+    <p class="hero-role">MS, Data Management &amp; Analytics</p>
+    <p class="hero-affil">Washington University of Science and Technology</p>
+    <p class="hero-bio">Advancing U.S. national priorities through high-impact AI research in healthcare innovation, economic policy analytics, and climate-resilient agriculture. With 458 citations and an h-index of 14, my work spans precision medicine, explainable AI, and big data governance.</p>
+    <div class="hero-cta">
+      <a href="https://scholar.google.com/citations?hl=en&user=g7taBjgAAAAJ" target="_blank" class="btn-em">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/asmsaimon/" target="_blank" class="btn-outline">LinkedIn</a>
+      <a href="#contact" class="btn-outline">Contact</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="photo-wrap">
+      <img src="data:image/jpeg;base64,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" alt="Abu Saleh Muhammad Saimon" />
+    </div>
+    <div class="metrics-card">
+      <p class="metrics-card-title">Google Scholar — Verified Metrics</p>
+      <div class="metrics-row">
+        <div class="metric"><div class="metric-num" id="cit">0</div><div class="metric-label">Citations</div></div>
+        <div class="metric"><div class="metric-num" id="hid">0</div><div class="metric-label">h-index</div></div>
+        <div class="metric"><div class="metric-num" id="i10">0</div><div class="metric-label">i10-index</div></div>
+      </div>
+      <p class="chart-label">Citations per year</p>
+      <div class="bar-chart" id="chart">
+        <div class="bar-col"><div class="bar" data-h="4" style="height:4px"></div><span class="bar-year">2020</span></div>
+        <div class="bar-col"><div class="bar" data-h="4" style="height:4px"></div><span class="bar-year">2021</span></div>
+        <div class="bar-col"><div class="bar" data-h="4" style="height:4px"></div><span class="bar-year">2022</span></div>
+        <div class="bar-col"><div class="bar" data-h="4" style="height:4px"></div><span class="bar-year">2023</span></div>
+        <div class="bar-col"><div class="bar" data-h="11" style="height:11px"></div><span class="bar-year">2024</span></div>
+        <div class="bar-col"><div class="bar" data-h="60" style="height:60px"></div><span class="bar-year">2025</span></div>
+        <div class="bar-col"><div class="bar" data-h="30" style="height:30px"></div><span class="bar-year">2026</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BADGES -->
+<div class="badges-strip">
+  <span class="badge badge-gold">🏆 Best Paper Award — AIR 2025</span>
+  <span class="badge badge-em">📋 IEEE AIC 2025 Reviewer</span>
+  <span class="badge badge-slate">⚖️ Invited Judge — Israeli–Indian Hackathon 2025</span>
+  <span class="badge badge-slate">🎓 President's List · GPA 4.00/4.00</span>
+  <span class="badge badge-em">📄 15 Peer-Reviewed Publications</span>
+  <span class="badge badge-slate">🏛️ WUST, Alexandria VA</span>
+</div>
+
+<!-- RESEARCH INTERESTS -->
+<div id="research">
+  <div class="section">
+    <p class="sec-eyebrow">Focus Areas</p>
+    <h2 class="sec-title">Research Interests</h2>
+    <div class="interests-grid">
+      <div class="interest-card"><div class="interest-icon">🧬</div><div class="interest-title">AI in Healthcare &amp; Precision Medicine</div><div class="interest-desc">Predictive models and explainable AI for early disease detection, personalized treatment, and genomics-based drug discovery.</div></div>
+      <div class="interest-card"><div class="interest-icon">📊</div><div class="interest-title">Big Data for U.S. Economic Policy</div><div class="interest-desc">Data-driven frameworks leveraging ML and MIS to support economic growth, resilience, and public policy.</div></div>
+      <div class="interest-card"><div class="interest-icon">🔍</div><div class="interest-title">Explainable AI &amp; Predictive Modeling</div><div class="interest-desc">Transparent, interpretable AI architectures for healthcare equity, credit risk, and institutional decision-making.</div></div>
+      <div class="interest-card"><div class="interest-icon">💊</div><div class="interest-title">Genomics &amp; Drug Discovery</div><div class="interest-desc">Integrating genomic selection with ML pipelines to advance targeted cancer therapy and oncology research.</div></div>
+      <div class="interest-card"><div class="interest-icon">🌾</div><div class="interest-title">Climate-Resilient Agriculture</div><div class="interest-desc">Applying AI and genomic data to enhance crop yield resilience under climate change — bridging food security and data science.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PUBLICATIONS -->
+<div id="publications" class="section-alt">
+  <div class="section">
+    <p class="sec-eyebrow">Peer-Reviewed Work</p>
+    <h2 class="sec-title">Selected Publications</h2>
+    <div class="pub-list">
+      <div class="pub-item"><span class="pub-num">01</span><div><div class="pub-title"><a href="https://doi.org/10.63332/joph.v5i4.1178" target="_blank">AI-Driven Business Analytics for Economic Growth Leveraging Machine Learning and MIS for Data-Driven Decision-Making in the U.S. Economy</a></div><div class="pub-meta">Haldar, Alam, Rahman, Miah, Chakraborty, Saimon et al. — Journal of Posthumanism, 5(4), 2025</div><div class="pub-tags"><span class="pub-tag tag-cite">37 citations</span><span class="pub-tag tag-year">2025</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">02</span><div><div class="pub-title"><a href="https://doi.org/10.62304/ijmisds.v1i1.113" target="_blank">Enhancing Textile Quality Control with IoT Sensors: A Case Study of Automated Defect Detection</a></div><div class="pub-meta">Islam, Mintoo, Saimon — Global Mainstream Journal, 1(1), 2024</div><div class="pub-tags"><span class="pub-tag tag-cite">31 citations</span><span class="pub-tag tag-year">2024</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">03</span><div><div class="pub-title"><a href="https://doi.org/10.63332/joph.v5i1.1993" target="_blank">AI-Driven Precision Medicine Leveraging Machine Learning and Big Data Analytics for Genomics-Based Drug Discovery</a></div><div class="pub-meta">Manik, Mohonta, Karim, Miah, Islam, Chy, Adnan, Saimon — Journal of Posthumanism, 5(1), 2025</div><div class="pub-tags"><span class="pub-tag tag-cite">27 citations</span><span class="pub-tag tag-year">2025</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">04</span><div><div class="pub-title"><a href="https://doi.org/10.70937/jnes.v1i01.28" target="_blank">National Resilience Through AI-Driven Data Analytics and Cybersecurity for Real-Time Crisis Response</a></div><div class="pub-meta">Mintoo, Saimon, Bakhsh, Akter — American Journal of Scholarly Research and Innovation, 1(01), 2022</div><div class="pub-tags"><span class="pub-tag tag-cite">27 citations</span><span class="pub-tag tag-year">2022</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">05</span><div><div class="pub-title"><a href="https://doi.org/10.62441/nano-ntp.v17i3.5444" target="_blank">Leveraging AI-Powered Predictive Analytics for Early Detection of Chronic Diseases</a></div><div class="pub-meta">Manik, Saimon, Miah, Ahmed, Khair, Moniruzzaman, Islam, Bhuiyan — Nanotechnology Perceptions, 17(3), 2021</div><div class="pub-tags"><span class="pub-tag tag-cite">26 citations</span><span class="pub-tag tag-year">2021</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">06</span><div><div class="pub-title"><a href="https://doi.org/10.63332/joph.v5i1.1996" target="_blank">Explainable AI in Healthcare: Leveraging Machine Learning for Personalized Treatment Recommendations</a></div><div class="pub-meta">Islam, Manik, Moniruzzaman, Saimon et al. — Journal of Posthumanism, 5(1), 2025</div><div class="pub-tags"><span class="pub-tag tag-year">2025</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">07</span><div><div class="pub-title"><a href="https://doi.org/10.62754/joe.v3i8.6775" target="_blank">Big Data Analysis and Prediction of COVID-19 Epidemic Using Machine Learning Models in Healthcare Sector</a></div><div class="pub-meta">Hossain, Bhuiyan, Islam, Moniruzzaman, Ahmed, Das, Saimon, Manik — Journal of Ecohumanism, 3(8), 2024</div><div class="pub-tags"><span class="pub-tag tag-year">2024</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">08</span><div><div class="pub-title"><a href="https://doi.org/10.62441/nano-ntp.v18i2.5443" target="_blank">Integrating Genomic Data and Machine Learning to Advance Precision Oncology and Targeted Cancer Therapies</a></div><div class="pub-meta">Manik, Hossain, Ahmed, Rozario, Miah, Moniruzzaman, Islam, Saimon — Nanotechnology Perceptions, 18(2), 2022</div><div class="pub-tags"><span class="pub-tag tag-year">2022</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">09</span><div><div class="pub-title">Integrating Genomic Selection and Machine Learning to Enhance Corn Yield Resilience Under Climate Change</div><div class="pub-meta">Saimon, Moniruzzaman, Islam, Ahmed, Rahaman, Hossain, Manik — J. Environmental and Agricultural Studies, 4(2), 2023</div><div class="pub-tags"><span class="pub-tag tag-year">2023</span></div></div></div>
+      <div class="pub-item"><span class="pub-num">10</span><div><div class="pub-title"><a href="https://doi.org/10.32996/bjpps.2024.1.1.7" target="_blank">Machine Learning Approaches to Identify and Optimize Plant-Based Bioactive Compounds for Targeted Cancer Treatments</a></div><div class="pub-meta">Khair, Bhuiyan, Manik, Hossain, Islam, Moniruzzaman, Saimon — British Journal of Pharmacy and Pharmaceutical Sciences, 2024</div><div class="pub-tags"><span class="pub-tag tag-year">2024</span></div></div></div>
+    </div>
+    <p class="pub-more">Showing 10 of 15 publications. <a href="https://scholar.google.com/citations?hl=en&user=g7taBjgAAAAJ" target="_blank">View all on Google Scholar →</a></p>
+  </div>
+</div>
+
+<!-- SERVICE -->
+<div id="service">
+  <div class="section">
+    <p class="sec-eyebrow">Conferences &amp; Academic Service</p>
+    <h2 class="sec-title">Professional Service</h2>
+    <div class="service-grid">
+      <div class="service-card"><div class="service-tag">Conference Paper · IEEE</div><div class="service-title">Big Data Analytics for Credit Risk Assessment</div><div class="service-venue">IEEE ICMLAS 2025 (pp. 1379–1390)</div><div class="service-detail">Manik, Saimon et al. — Published in proceedings</div></div>
+      <div class="service-card"><div class="service-tag">🏆 Best Paper · Springer</div><div class="service-title">Predictive Modelling for Early Detection of Type 2 Diabetes Using AI-Driven ML</div><div class="service-venue">AIR 2025, Nazarbayev University, Kazakhstan</div><div class="service-detail">Best Paper Award recipient</div></div>
+      <div class="service-card"><div class="service-tag">Conference Paper · IEEE</div><div class="service-title">Optimizing Epidemic Response Through AI-Based Predictions</div><div class="service-venue">IEEE ICECET 2025, Paris, France</div><div class="service-detail">Rozario, Mahmud, Moniruzzaman, Islam, Ahmed, Saimon, Hossin — July 2025</div></div>
+      <div class="service-card"><div class="service-tag">Program Committee · IEEE</div><div class="service-title">Peer Reviewer &amp; Program Committee Member</div><div class="service-venue">4th IEEE World Conference on Applied Intelligence and Computing (AIC 2025)</div><div class="service-detail">Reviewed 10 original research submissions</div></div>
+      <div class="service-card"><div class="service-tag">Invited Judge · International</div><div class="service-title">Judge — Israeli–Indian Hackathon 2025</div><div class="service-venue">University of Haifa · Tel Aviv University · Thapar Institute of Engineering &amp; Technology</div><div class="service-detail">Applied AI, healthcare solutions &amp; sustainable technologies — Aug 2025</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- AWARDS -->
+<div class="section-alt">
+  <div class="section">
+    <p class="sec-eyebrow">Recognition</p>
+    <h2 class="sec-title">Honors &amp; Awards</h2>
+    <div class="award-list">
+      <div class="award-card"><div class="award-icon">🏆</div><div><div class="award-title">Best Paper Award — International Conference on AI and Robotics (AIR 2025)</div><div class="award-source">Nazarbayev University, Kazakhstan · Springer</div><div class="award-desc">Awarded for predictive modelling of early-detection Type 2 Diabetes — selected for innovation, scientific merit, and public health impact.</div></div></div>
+      <div class="award-card"><div class="award-icon">🎓</div><div><div class="award-title">President's List — Perfect GPA 4.00/4.00</div><div class="award-source">Washington University of Science and Technology · MSIT Program</div><div class="award-desc">Recognized for exceptional academic performance in the Master's program in Data Management &amp; Analytics.</div></div></div>
+      <div class="award-card"><div class="award-icon">📜</div><div><div class="award-title">Board Merit Scholarship</div><div class="award-source">Dhaka Education Board, Bangladesh · HSC 2014</div><div class="award-desc">National-level merit scholarship for academic excellence in the top percentile during pre-university education.</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- BACKGROUND -->
+<div id="about">
+  <div class="section">
+    <p class="sec-eyebrow">Background</p>
+    <h2 class="sec-title">Education &amp; Experience</h2>
+    <div class="tl-grid">
+      <div>
+        <p class="tl-sub">Education</p>
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-dot filled"></div><div><div class="tl-period">Sep 2024</div><div class="tl-title">MS in Data Management &amp; Analytics</div><div class="tl-org">Washington University of Science &amp; Technology, Alexandria VA</div><div class="tl-desc">GPA 4.00/4.00 · President's List · Focus: AI, ML, Big Data, Healthcare Analytics</div></div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div><div class="tl-period">Jan 2020</div><div class="tl-title">BBA in Marketing</div><div class="tl-org">North South University, Dhaka, Bangladesh</div><div class="tl-desc">Foundation in data-driven marketing strategy and business analytics</div></div></div>
+        </div>
+      </div>
+      <div>
+        <p class="tl-sub">Experience</p>
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-dot filled"></div><div><div class="tl-period">Jan 2025 – Present</div><div class="tl-title">Business Analyst</div><div class="tl-org">Anna Global Technologies LLC, Plano TX</div><div class="tl-desc">Requirements analysis, Agile/Scrum sprint planning, wireframing, and process workflow design.</div></div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div><div class="tl-period">Oct 2021 – Dec 2022</div><div class="tl-title">Project Coordinator — Branding</div><div class="tl-org">realme, Dhaka, Bangladesh</div><div class="tl-desc">Led 4 major branding campaigns; 95% on-schedule delivery; 30% event attendance boost.</div></div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div><div class="tl-period">Feb 2020 – Oct 2021</div><div class="tl-title">Social Media Analyst — Branding</div><div class="tl-org">realme, Dhaka, Bangladesh</div><div class="tl-desc">25% engagement increase and 40% web traffic growth through data-backed campaign strategy.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section-alt">
+  <div class="section">
+    <p class="sec-eyebrow">Get in Touch</p>
+    <h2 class="sec-title">Contact</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-bio">Open to research collaborations, peer review requests, speaking invitations, and academic partnerships — particularly in AI healthcare, economic analytics, and explainable AI.</p>
+        <div class="contact-links">
+          <a href="mailto:asm.saimon@gmail.com" class="contact-link"><span>✉️</span> asm.saimon@gmail.com</a>
+          <a href="mailto:abus.student@wust.edu" class="contact-link"><span>🏛️</span> abus.student@wust.edu</a>
+          <a href="https://www.linkedin.com/in/asmsaimon/" target="_blank" class="contact-link"><span>💼</span> linkedin.com/in/asmsaimon</a>
+          <a href="https://scholar.google.com/citations?hl=en&user=g7taBjgAAAAJ" target="_blank" class="contact-link"><span>📚</span> Google Scholar</a>
+        </div>
+      </div>
+      <div class="form-card">
+        <div class="form-group"><label class="form-label">Name</label><input class="form-input" type="text" placeholder="Your name" /></div>
+        <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email" placeholder="your@email.com" /></div>
+        <div class="form-group"><label class="form-label">Subject</label><input class="form-input" type="text" placeholder="Research collaboration / Review request / Other" /></div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" rows="4"></textarea></div>
+        <button class="form-submit">Send Message</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-name">Abu Saleh Muhammad Saimon</div>
+    <div class="footer-sub">AI &amp; Data Science Researcher · Washington University of Science and Technology · Herndon, VA</div>
+  </div>
+  <div class="footer-right">
+    <div>salehsaimon.com</div>
+    <div style="margin-top:0.3rem">Profile powered by <a href="https://researchangel.org" target="_blank">ResearchAngel</a></div>
+  </div>
+</footer>
+
+<script>
+  function animateCount(el, target, duration) {
+    let start = 0;
+    const step = target / (duration / 16);
+    const t = setInterval(() => {
+      start += step;
+      if (start >= target) { start = target; clearInterval(t); }
+      el.textContent = Math.floor(start);
+    }, 16);
+  }
+
+  function animateBars() {
+    const bars = document.querySelectorAll(".bar");
+    bars.forEach((bar, i) => {
+      const finalPx = parseInt(bar.dataset.h);
+      bar.style.height = "3px";
+      bar.style.transition = "none";
+      setTimeout(() => {
+        bar.style.transition = "height 0.85s cubic-bezier(0.23,1,0.32,1)";
+        bar.style.height = finalPx + "px";
+      }, 100 + i * 100);
+    });
+  }
+
+  // Run on DOMContentLoaded — no intersection observer needed since chart is in hero
+  document.addEventListener("DOMContentLoaded", () => {
+    setTimeout(() => {
+      animateCount(document.getElementById("cit"), 458, 1200);
+      animateCount(document.getElementById("hid"), 14,  900);
+      animateCount(document.getElementById("i10"), 20,  1000);
+      animateBars();
+    }, 300);
+  });
+</script>
+</body>
+</html>
